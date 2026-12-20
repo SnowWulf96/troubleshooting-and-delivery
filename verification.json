@@ -1,0 +1,10 @@
+{
+  "slug": "troubleshooting-and-delivery",
+  "lessons": 27,
+  "modules": 9,
+  "nodeTests": 8,
+  "executionChecks": 116,
+  "sourceHash": "75c897ebf379c6b40da1cf6c78a8cf919c32e258ee1aa6c24f9b2ea5e23a8d08",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}

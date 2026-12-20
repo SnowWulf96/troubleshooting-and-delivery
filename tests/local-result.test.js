@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {checkReportedOutput} from '../local-result.js';
+test('reported output matching normalises line endings but preserves values and case',()=>{assert.equal(checkReportedOutput('first\r\nsecond\r\n','first\nsecond'),true);assert.equal(checkReportedOutput('A','a'),false);assert.equal(checkReportedOutput('10','100'),false);assert.equal(checkReportedOutput('PS> 10','10'),false);assert.equal(checkReportedOutput('anything',undefined),false);});
