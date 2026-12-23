@@ -1,22 +1,11 @@
-# Review and verification
+# Course review
 
-## Executed checks
+27 lessons, 15 concept guides, 11 engine/metadata tests, and 116 execution checks.
 
-- 27 authored lessons with examples, solutions, unfinished starters, and quiz metadata.
-- 116 execution checks passed using Pyodide 0.27.7.
-- 8 engine and metadata tests passed.
-- Runnable counterexamples exercise wrong boundary, filtering, scope, or failure behaviour where specified.
-- Reference examples are included in execution checks. SQL scripts share one parser between browser and native checks, including quoted semicolons, comments, and trigger bodies.
-- Metadata validation checks unique routes, fixtures, diagrams, supported runtimes, and complete external-lab labels.
+Examples, correct solutions, unfinished starters, standalone reference programs, and authored incorrect counterexamples are included in execution checks. Validators target specified learning contracts rather than proving arbitrary programs correct.
 
-## Review boundaries
+All lessons have linked guides with examples and primary reading. Guides open on separate focused pages, with a return to the lesson. Code/input/output context is preserved in the shared code editor when following a guide. Every page has a persistent Learning hub link.
 
-Browser exercises run locally in a pinned Pyodide 0.27.7 Python runtime, with SQLite when needed. They do not connect to a production database or cloud account. SQL practice uses SQLite; database-specific syntax and behaviour are labelled. Each run starts with fresh sample data and temporary files.
+Python and SQLite exercises run in pinned Pyodide 0.27.7 with fresh sample data. Vendor-specific syntax and platform labs are labelled. Browser models do not run DAX/M, Spark, Terraform, Kubernetes, Argo, or cloud administration.
 
-1 external-tool labs are present. Their platform examples are documented and labelled; they were not executed against real vendor services. Native/Pyodide checks cannot establish production performance, distributed guarantees, cloud permissions, or full DAX/M equivalence.
-
-Core-concept review checks the distinctions relevant to this course: logs, troubleshooting, incidents, runbooks, testing, CI/CD, deployment, schema changes, alerts, freshness, observability, documentation. The central hub records cross-course coverage and final release status.
-
-## Shared fixes
-
-The learning engine preserves output when answering quizzes, ignores stale worker events, validates stored progress, handles cancellation, packages imported assets, and keeps local-only tool practice separate from browser execution. Progress is keyed by stable lesson IDs.
+The library review checks source links, spelling, explanation length, role coverage, stored progress, links, rendering, build assets, and publication. External administration is not claimed executed. For the final findings, native-lab scope, and release evidence, see the [central review](https://github.com/SnowWulf96/data-learning-hub/blob/main/REVIEW.md) and [coverage matrix](https://github.com/SnowWulf96/data-learning-hub/blob/main/COVERAGE.md).

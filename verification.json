@@ -2,9 +2,24 @@
   "slug": "troubleshooting-and-delivery",
   "lessons": 27,
   "modules": 9,
-  "nodeTests": 8,
+  "nodeTests": 11,
   "executionChecks": 116,
   "sourceHash": "75c897ebf379c6b40da1cf6c78a8cf919c32e258ee1aa6c24f9b2ea5e23a8d08",
+  "fileHashes": {
+    "app.js": "dbd1f990d77a5e0a5a4d6a1e335574a8d5fae73c7fec67294179369a198060a9",
+    "concepts.js": "080beaf40a61e6c71e9ed3c446cc824754a7555952f95830f0497e3fcf3a3806",
+    "course.js": "9c8a734e5d4b6c542f4977547b0ddac79a6dc89620724709a67bcfba60abf100",
+    "curriculum.js": "75c897ebf379c6b40da1cf6c78a8cf919c32e258ee1aa6c24f9b2ea5e23a8d08",
+    "index.html": "f39f297be35c38ffc76e74a4bffafb273a2d41d09107a166efb4d02fae4281a9",
+    "learning-notes.js": "00eca98d01c1537a8068a5066de51435368c535c5f468567900ca26604cf4615",
+    "local-result.js": "3684fdafa569233bf95cfff5c848aedcafe9af5d81eba3ca2bad0f7a2668049a",
+    "progress.js": "b6b1714c8ee83c0d2babf7aecef6be4e13fdebe7a08a95b8791c438fbbe1fd7e",
+    "python-worker.js": "de9c268fc521b3c2245a0efa37fd9c192ea17f66d03912fc8a331d8cf4a8a1da",
+    "runner.js": "2b610c2105791262066fe0cfcb54d2020a8708065a77cf419fd78c7a1cf6b276",
+    "sql-runtime-cases.js": "d2233d757614b04f779dd4f131217ad7a06f9d4434c57e45170abf39696944d8",
+    "sql-runtime.js": "202ec4b09f3ebb998db7669dd2598eb3c9deb78dddb218d653beceb1d758b621",
+    "styles.css": "d66f7a7aab9514d2b82613d33c324f5a9f3e7ac61ca5c464fcf9accf82da1cbf"
+  },
   "status": "passed",
   "runtime": "Pyodide 0.27.7"
 }
